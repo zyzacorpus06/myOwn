@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Void Observatory</title><meta name="theme-color" content="#03040a">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Void Observatory</h1></header>
+<main>
+<section class="view"><canvas id="cv" width="1080" height="1920" aria-label="Artwork preview. Tap for full screen"></canvas></section>
+<section class="panel">
+<label>Your words<textarea id="text" rows="4" placeholder="Freedom is not the absence of gravity. It is learning how to move despite it."></textarea></label>
+<label class="check"><input type="checkbox" id="overlay"> Show my words on the image</label>
+<label>Atmosphere<select id="preset"></select></label>
+<label>Color palette<select id="palette"></select></label>
+<label>Format<select id="format"></select></label>
+<label>Resolution<select id="res"><option value="0.5">Small (half)</option><option value="1" selected>Standard</option><option value="2">Large (double)</option></select></label>
+<details><summary>Adjust visuals</summary><div id="sliders"></div></details>
+<div class="row"><button id="gen" class="main">Generate image</button><button id="vary">New variation</button></div>
+<div class="row"><button id="png">Download PNG</button><button id="jpg">Download JPEG</button></div>
+<div class="row"><button id="full">Full screen</button><button id="save">Save to gallery</button></div>
+<p id="status" role="status"></p>
+<h2>Gallery</h2><div id="gallery"></div>
+</section></main>
+<dialog id="dlg"><img id="big" alt="Full preview"><div class="row"><button id="del" hidden>Delete</button><button id="close">Close</button></div></dialog>
+<script src="script.js"></script></body></html>
